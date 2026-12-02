@@ -1,0 +1,9 @@
+{
+  "versionCode": 100,
+  "versionName": "0.1.0",
+  "apks": {
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.1.0/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro/releases/tag/v0.1.0"
+  },
+  "notas": "Primera versión de prueba de CobroSeguro."
+}
