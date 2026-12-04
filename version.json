@@ -1,9 +1,9 @@
 {
-  "versionCode": 406,
-  "versionName": "0.4.6",
+  "versionCode": 407,
+  "versionName": "0.4.7",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.6/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.6/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.7/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.7/cobroseguro-admin.apk"
   },
-  "notas": "En celulares Receptor y Visor ahora siempre puedes elegir qué pagos ver."
+  "notas": "Voz del Visor con configuración propia (engranaje) y horario nocturno. El segundo Yape (Island) ahora se activa a pedido."
 }
