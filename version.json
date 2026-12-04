@@ -1,9 +1,9 @@
 {
-  "versionCode": 402,
-  "versionName": "0.4.2",
+  "versionCode": 403,
+  "versionName": "0.4.3",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.2/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.2/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.3/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.3/cobroseguro-admin.apk"
   },
-  "notas": "Receptor y Visor rediseñados"
+  "notas": "Avisos de pago más confiables"
 }
