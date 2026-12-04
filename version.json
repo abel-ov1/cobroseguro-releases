@@ -1,9 +1,9 @@
 {
-  "versionCode": 201,
-  "versionName": "0.2.1",
+  "versionCode": 300,
+  "versionName": "0.3.0",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.2.1/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro/releases/tag/v0.2.1"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.3.0/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro/releases/tag/v0.3.0"
   },
-  "notas": "Admin sin lector de notificaciones"
+  "notas": "Fase 2: Receptor, totales y push al Visor"
 }
