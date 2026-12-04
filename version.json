@@ -1,9 +1,9 @@
 {
-  "versionCode": 400,
-  "versionName": "0.4.0",
+  "versionCode": 401,
+  "versionName": "0.4.1",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.0/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.0/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.1/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.1/cobroseguro-admin.apk"
   },
-  "notas": "Interfaz nueva, rol ambos y pagos al instante"
+  "notas": "Aviso de versión nueva al abrir la app"
 }
