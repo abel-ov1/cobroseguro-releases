@@ -1,9 +1,9 @@
 {
-  "versionCode": 408,
-  "versionName": "0.4.8",
+  "versionCode": 409,
+  "versionName": "0.4.9",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.8/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.8/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.9/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.9/cobroseguro-admin.apk"
   },
-  "notas": "Voz mejorada: horario con días a tu gusto, el nombre se lee bien (\"Abel pagó un sol\"), código opcional y modo tienda a pantalla completa."
+  "notas": "Plin de BBVA reconocido con el formato real, la voz habla más rápido y aviso un día antes de que venza el plan."
 }
