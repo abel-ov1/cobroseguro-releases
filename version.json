@@ -1,9 +1,9 @@
 {
-  "versionCode": 407,
-  "versionName": "0.4.7",
+  "versionCode": 408,
+  "versionName": "0.4.8",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.7/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.7/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.8/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.8/cobroseguro-admin.apk"
   },
-  "notas": "Voz del Visor con configuración propia (engranaje) y horario nocturno. El segundo Yape (Island) ahora se activa a pedido."
+  "notas": "Voz mejorada: horario con días a tu gusto, el nombre se lee bien (\"Abel pagó un sol\"), código opcional y modo tienda a pantalla completa."
 }
