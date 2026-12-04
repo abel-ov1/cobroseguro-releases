@@ -1,9 +1,9 @@
 {
-  "versionCode": 403,
-  "versionName": "0.4.3",
+  "versionCode": 404,
+  "versionName": "0.4.4",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.3/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.3/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.4/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.4/cobroseguro-admin.apk"
   },
-  "notas": "Avisos de pago más confiables"
+  "notas": "Clientes Negocios, registro simple, Plin BBVA y avisos al admin"
 }
