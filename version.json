@@ -1,9 +1,9 @@
 {
-  "versionCode": 410,
-  "versionName": "0.4.10",
+  "versionCode": 411,
+  "versionName": "0.4.11",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.10/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.10/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.11/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.11/cobroseguro-admin.apk"
   },
-  "notas": "El Receptor ya no se duerme y envía los pagos apenas vuelve internet. Guía para tu marca de celular y mejoras en la voz."
+  "notas": "Ahora puedes apagar el Receptor o ponerle horario. Viene encendido las 24 horas."
 }
