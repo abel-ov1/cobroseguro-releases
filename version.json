@@ -1,9 +1,9 @@
 {
-  "versionCode": 405,
-  "versionName": "0.4.5",
+  "versionCode": 406,
+  "versionName": "0.4.6",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.5/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.5/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.6/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.6/cobroseguro-admin.apk"
   },
-  "notas": "Ahora puedes elegir qué Yapes ve cada celular, uno por uno."
+  "notas": "En celulares Receptor y Visor ahora siempre puedes elegir qué pagos ver."
 }
