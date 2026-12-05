@@ -1,9 +1,9 @@
 {
-  "versionCode": 411,
-  "versionName": "0.4.11",
+  "versionCode": 412,
+  "versionName": "0.4.12",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.11/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.11/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.12/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.12/cobroseguro-admin.apk"
   },
-  "notas": "Ahora puedes apagar el Receptor o ponerle horario. Viene encendido las 24 horas."
+  "notas": "Nuevo diseño, estadísticas por fecha, ajustes en el engranaje y avisos más rápidos y confiables."
 }
