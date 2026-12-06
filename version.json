@@ -1,9 +1,9 @@
 {
-  "versionCode": 414,
-  "versionName": "0.4.14",
+  "versionCode": 415,
+  "versionName": "0.4.15",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.14/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.14/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.15/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.15/cobroseguro-admin.apk"
   },
-  "notas": "Sonido de pago a volumen alto (respeta vibrar y silencio). Notificación de pago más compacta que se ve completa en la barra. Un Visor de un negocio vencido ya no ve pagos."
+  "notas": "Notificación de pago: nombre más grande y nombre/monto en blanco"
 }
