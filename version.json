@@ -1,9 +1,9 @@
 {
-  "versionCode": 413,
-  "versionName": "0.4.13",
+  "versionCode": 414,
+  "versionName": "0.4.14",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.13/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.13/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.14/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.14/cobroseguro-admin.apk"
   },
-  "notas": "Notificación de pago más clara: título, nombre y monto grande, con sonido propio (marimba) que se puede apagar en ⚙ Voz. El aviso fijo se repone si se quita. Las promos de crédito de Yape ya no salen como pago. Mejoras en el Resumen del admin."
+  "notas": "Sonido de pago a volumen alto (respeta vibrar y silencio). Notificación de pago más compacta que se ve completa en la barra. Un Visor de un negocio vencido ya no ve pagos."
 }
