@@ -1,9 +1,9 @@
 {
-  "versionCode": 416,
-  "versionName": "0.4.16",
+  "versionCode": 417,
+  "versionName": "0.4.17",
   "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.16/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.16/cobroseguro-admin.apk"
+    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.17/cobroseguro.apk",
+    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.17/cobroseguro-admin.apk"
   },
-  "notas": "El sonido de pago suena también con la app cerrada y respeta la excepción de No molestar"
+  "notas": "Aviso claro si falta el acceso a notificaciones del Receptor"
 }
