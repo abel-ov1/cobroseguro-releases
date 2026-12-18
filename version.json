@@ -1,9 +1,9 @@
 {
-  "versionCode": 417,
-  "versionName": "0.4.17",
-  "apks": {
-    "cliente": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.17/cobroseguro.apk",
-    "admin": "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.4.17/cobroseguro-admin.apk"
-  },
-  "notas": "Aviso claro si falta el acceso a notificaciones del Receptor"
+    "versionCode":  9905,
+    "versionName":  "0.99.5",
+    "apks":  {
+                 "cliente":  "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.99.5/cobroseguro.apk",
+                 "admin":  "https://github.com/abel-ov1/cobroseguro-releases/releases/download/v0.99.5/cobroseguro-admin.apk"
+             },
+    "notas":  "Pantallas adaptadas a letra grande y celulares chicos; monto completo en las tarjetas; Voz muestra solo los Yapes que el Visor ve"
 }
